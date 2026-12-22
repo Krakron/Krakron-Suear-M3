@@ -41,4 +41,12 @@ The web server listens only on `127.0.0.1`. Frames stay in memory unless you cli
 - [Observations on video registration and JPEG fragments](https://github.com/davidyen1124/suear-mjpeg-over-adb/blob/main/PROTOCOL.md)
 - [Sean Pesce's Suear Web Viewer](https://github.com/SeanPesce/Suear-Web-Viewer) and [message definitions](https://github.com/SeanPesce/Suear-Web-Viewer/blob/main/suear_struct.py)
 
-This is an independent Windows client. The ZIP preserves the original tested build. Its bundled notes predate the successful hardware test.
+This is an independent Windows client. The ZIP includes the tested source files and a copy of the license.
+
+## License
+
+Copyright (C) 2026 Krakron
+
+Krakron Suear M3 Viewer is free software. You may redistribute it and modify it under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`), as published by the Free Software Foundation.
+
+The software comes without any warranty, including the implied warranties of merchantability and fitness for a particular purpose. See [LICENSE](LICENSE) for the full terms.

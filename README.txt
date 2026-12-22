@@ -39,7 +39,7 @@ keep sending after the viewer closes.
 
 The viewer uses the Python installation on your PC (3.10 or later) and
 Windows PowerShell. It needs no additional packages, administrator access
-or copy of the old viewer. All four files should stay together. The viewer
+or copy of the old viewer. Keep the extracted files together. The viewer
 uses a temporary 127.0.0.1 address and a new private path each time. It
 keeps frames in memory and makes no cloud requests or automatic recordings.
 
@@ -54,11 +54,23 @@ A single receiver shares the most recent complete JPEG with each open tab.
 This client does not modify camera settings or firmware.
 
 Tested with simulated UDP camera traffic and FFmpeg, including packet
-loss, reordering, and streaming to two clients. Still needs a live test
-on Windows with the BK7231U-XRH-M3 V10 camera.
+loss, reordering, and streaming to two clients. Live video confirmed on
+Windows with a YPC BK7231U-XRH-M3 running firmware V10.
 
 Protocol references
 
 https://github.com/davidyen1124/suear-mjpeg-over-adb/blob/main/PROTOCOL.md
 https://github.com/SeanPesce/Suear-Web-Viewer/blob/main/suear_mirror.py
 https://github.com/SeanPesce/Suear-Web-Viewer/blob/main/suear_struct.py
+
+License
+
+Copyright (C) 2026 Krakron
+
+Krakron Suear M3 Viewer is free software. You may redistribute it and
+modify it under the GNU General Public License, version 3 only
+(GPL-3.0-only), as published by the Free Software Foundation.
+
+The software comes without any warranty, including the implied warranties
+of merchantability and fitness for a particular purpose. See the included
+LICENSE file for the full terms.
